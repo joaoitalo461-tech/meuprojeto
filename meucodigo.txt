@@ -1,0 +1,82 @@
+//Alterando o arquivo
+
+Atividade - Lógica de Programção
+
+1. (IF) Solicite a idade de uma pessoa e informe se ela é maior ou menor de idade.
+
+using System;
+
+public class program
+{
+    public static void Main(string[] args)
+    {
+
+        Console.WriteLine("____Digite sua idade:____");
+        int idade = int.Parse(Console.ReadLine());
+
+        if (idade >=18)
+        {
+            Console.WriteLine("Você é maior de idade");
+        }
+        else
+        {
+            Console.WriteLine("Você é menor de idade");
+        }
+    }
+}
+
+-------------------------------------------
+2. (WHILE) Crie um progrma que peça números ao usuário até ele digite 0. Ao final, exiba a soma dos números informados.
+
+using System;
+
+public class program
+{
+    public static void Main(string[] args)
+    {
+
+        int soma = 0;
+        int count = 0;
+
+        while (count != 5 )
+        {
+            Console.WriteLine("____Digite um número ( 0 para sair ):____");
+            int numero = int.Parse(Console.ReadLine());
+            
+            count++;
+            soma += numero;
+    
+            if (numero ==0)
+            {
+                break;
+            }
+        }
+
+        Console.WriteLine($"A soma dos números digitados: {soma}");
+
+    }
+}
+
+--------------------------------------------
+3. (FOR) Crie um programa que solicite um número inteiro e exiba a tabuada desse número 1 a 10 utilizando o laço for.
+
+using System;
+
+public class program
+{
+    public static void Main(string[] args)
+    {
+
+        int tabuada = 0;
+
+            Console.WriteLine("____Digite um número:____");
+            int numero = int.Parse(Console.ReadLine());
+
+        for (int count = 1; count < 10; count++)
+        {
+            tabuada = numero * count;
+            Console.WriteLine($" Tabuada: {numero} x { count } = {tabuada} ");
+        }
+       
+    }
+}
